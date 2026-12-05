@@ -30,7 +30,7 @@ class UserError extends Error {
 
 const SECURITY: Record<string, string> = {
   "Content-Security-Policy":
-    "default-src 'self'; script-src 'self' https://apis.google.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.googleapis.com; frame-src https://docs.google.com https://drive.google.com https://accounts.google.com https://content.googleapis.com; frame-ancestors 'none'; base-uri 'none'; form-action 'self' https://auth.buffer.com",
+    "default-src 'self'; script-src 'self' https://apis.google.com https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://*.googleusercontent.com https://*.gstatic.com; connect-src 'self' https://*.googleapis.com https://cloudflareinsights.com; frame-src https://docs.google.com https://drive.google.com https://accounts.google.com https://content.googleapis.com; frame-ancestors 'none'; base-uri 'none'; form-action 'self' https://auth.buffer.com",
   "X-Content-Type-Options": "nosniff",
   "Referrer-Policy": "strict-origin-when-cross-origin", // origin only, so Google can match the picker key's website restriction
   "Strict-Transport-Security": "max-age=31536000",

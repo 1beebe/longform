@@ -42,7 +42,7 @@ function shell(name: string, title: string, main: string, opts: { script?: boole
   <span class="r" id="who">${opts.nav ?? ""}</span>
 </header>
 ${main}
-<footer class="foot"><a href="/privacy">Privacy</a><a href="/terms">Terms</a><span>Made by L. Beebe, LLC</span><span>Not affiliated with Buffer or Google.</span></footer>
+<footer class="foot"><a href="/privacy">Privacy</a><a href="/terms">Terms</a><span>Made by L. Beebe, LLC</span><a href="https://lbeebe.com/?utm_source=longform&amp;utm_medium=project&amp;utm_campaign=buffer-commit">Built by L. Beebe · AI training &amp; implementation</a><span>Not affiliated with Buffer or Google.</span></footer>
 ${script ? `<script src="/app.js" defer></script>` : ""}
 </body>
 </html>`;
