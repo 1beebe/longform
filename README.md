@@ -26,4 +26,8 @@ This README is for people reviewing how it works and for builders running their 
 
 `npm run preview` serves the front end on :8788 with fixture data (no Buffer, no AI) for layout work. `STATE=out` shows the landing page, `STATE=nodoc` the draft step, and `DEMO=1` swaps the bracketed fixtures for a public-domain draft (Thoreau's "Walking"). The landing page's screenshots in `public/shots/` are taken from `DEMO=1`, so they show the real app without anyone's private queue or writing.
 
+## License
+
+The source is available for noncommercial use under the [PolyForm Noncommercial License 1.0.0](LICENSE.md). You can run your own copy, learn from it and change it for noncommercial purposes. Commercial use needs written permission from Ligaya Beebe: ask at [lbeebe.com](https://lbeebe.com). See [NOTICE.md](NOTICE.md) for the credit line and for other people's work in this repo.
+
 Made by Ligaya Beebe (L. Beebe, LLC). Not affiliated with Buffer or Google.
